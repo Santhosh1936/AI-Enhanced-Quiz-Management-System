@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="text-align:center; margin-top: 50px;">
+    <h2>Welcome to Quiz App 🎓</h2>
+    <p>Please choose an option to continue:</p>
+    <div style="margin-top: 20px;">
+        <a href="{{ url_for('login') }}">
+            <button style="padding:10px 20px; margin-right: 15px;">Login</button>
+        </a>
+        <a href="{{ url_for('register') }}">
+            <button style="padding:10px 20px;">Register</button>
+        </a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-4">
+    <h2 class="mb-3 text-center">🏆 Live Leaderboard - {{ quiz.topic }} ({{ quiz.level }})</h2>
+    <p class="text-muted text-center">Created by: <strong>{{ quiz.created_by }}</strong></p>
+
+    <!-- Summary Section -->
+    <div class="row text-center mb-4" id="summary-section">
+        <div class="col-md-4">
+            <div class="card shadow-sm border-success">
+                <div class="card-body">
+                    <h5 class="card-title text-success">👥 Participants</h5>
+                    <p class="display-6" id="participants">0</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm border-primary">
+                <div class="card-body">
+                    <h5 class="card-title text-primary">📊 Average Score</h5>
+                    <p class="display-6" id="average">0 / 0</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm border-warning">
+                <div class="card-body">
+                    <h5 class="card-title text-warning">🥇 Highest Score</h5>
+                    <p class="display-6" id="highest">0 / 0</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaderboard Table -->
+    <table class="table table-bordered table-striped text-center" id="leaderboard-table">
+        <thead class="table-dark">
+            <tr>
+                <th>Rank</th>
+                <th>Student</th>
+                <th>Score</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody id="leaderboard-body">
+            <tr><td colspan="4" class="text-muted">Loading...</td></tr>
+        </tbody>
+    </table>
+
+    <div class="text-center mt-3">
+        <a href="{{ url_for('student_dashboard') if session.get('role') == 'student' else url_for('teacher_dashboard') }}"
+           class="btn btn-secondary">
+           ⬅ Back to Dashboard
+        </a>
+    </div>
+</div>
+
+<!-- ✅ Auto-refresh script -->
+<script>
+    async function loadLeaderboard() {
+        const res = await fetch("/leaderboard_data/{{ quiz.id }}");
+        const data = await res.json();
+
+        document.getElementById("participants").textContent = data.participants;
+        document.getElementById("average").textContent = `${data.average} / ${data.total}`;
+        document.getElementById("highest").textContent = `${data.highest} / ${data.total}`;
+
+        const tbody = document.getElementById("leaderboard-body");
+        tbody.innerHTML = "";
+
+        if (data.rows.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="4" class="text-muted">No results yet</td></tr>`;
+            return;
+        }
+
+        data.rows.forEach((row, index) => {
+            const tr = document.createElement("tr");
+            if (index === 0) tr.classList.add("table-success", "fw-bold");
+            tr.innerHTML = `
+                <td>${index + 1}</td>
+                <td>${row.student}</td>
+                <td>${row.score}</td>
+                <td>${row.total}</td>
+            `;
+            tbody.appendChild(tr);
+        });
+    }
+
+    loadLeaderboard(); // initial load
+    setInterval(loadLeaderboard, 10000); // refresh every 10s
+</script>
+{% endblock %}

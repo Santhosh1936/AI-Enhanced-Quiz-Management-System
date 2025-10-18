@@ -1,0 +1,2681 @@
+Microsoft Windows [Version 10.0.19045.6332]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\hp>\venv\Scripts\activate
+The system cannot find the path specified.
+
+C:\Users\hp>venv\Scripts\activate
+The system cannot find the path specified.
+
+C:\Users\hp>.\venv\Scripts\activate
+The system cannot find the path specified.
+
+C:\Users\hp>venv\Scripts\activate
+The system cannot find the path specified.
+
+C:\Users\hp>cd C:\Users\hp\my-quiz-app
+
+C:\Users\hp\my-quiz-app>venv\Scripts\activate
+
+(venv) C:\Users\hp\my-quiz-app>python main.py
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\main.py", line 19, in <module>
+    client = OpenAI(api_key=API_KEY)
+             ^^^^^^
+NameError: name 'OpenAI' is not defined. Did you mean: 'openai'?
+
+(venv) C:\Users\hp\my-quiz-app>python main.py
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\main.py", line 19, in <module>
+    client = openai.OpenAI(api_key=API_KEY)
+             ^^^^^^^^^^^^^
+AttributeError: module 'openai' has no attribute 'OpenAI'
+
+(venv) C:\Users\hp\my-quiz-app>python main.py
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\main.py", line 4, in <module>
+    from openai import OpenAI
+ImportError: cannot import name 'OpenAI' from 'openai' (C:\Users\hp\my-quiz-app\venv\Lib\site-packages\openai\__init__.py)
+
+(venv) C:\Users\hp\my-quiz-app>pip show openai
+Name: openai
+Version: 0.28.0
+Summary: Python client library for the OpenAI API
+Home-page: https://github.com/openai/openai-python
+Author: OpenAI
+Author-email: support@openai.com
+License:
+Location: C:\Users\hp\my-quiz-app\venv\Lib\site-packages
+Requires: aiohttp, requests, tqdm
+Required-by:
+
+(venv) C:\Users\hp\my-quiz-app>pip install --upgrade openai
+Requirement already satisfied: openai in c:\users\hp\my-quiz-app\venv\lib\site-packages (0.28.0)
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x00000236A5A02CF0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed')': /simple/openai/
+Collecting openai
+  Using cached openai-1.109.1-py3-none-any.whl.metadata (29 kB)
+Requirement already satisfied: anyio<5,>=3.5.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (4.11.0)
+Requirement already satisfied: distro<2,>=1.7.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (1.9.0)
+Requirement already satisfied: httpx<1,>=0.23.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (0.28.1)
+Requirement already satisfied: jiter<1,>=0.4.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (0.11.0)
+Requirement already satisfied: pydantic<3,>=1.9.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (2.11.9)
+Requirement already satisfied: sniffio in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (1.3.1)
+Requirement already satisfied: tqdm>4 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (4.67.1)
+Requirement already satisfied: typing-extensions<5,>=4.11 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (4.15.0)
+Requirement already satisfied: idna>=2.8 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from anyio<5,>=3.5.0->openai) (3.10)
+Requirement already satisfied: certifi in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpx<1,>=0.23.0->openai) (2025.8.3)
+Requirement already satisfied: httpcore==1.* in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpx<1,>=0.23.0->openai) (1.0.9)
+Requirement already satisfied: h11>=0.16 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpcore==1.*->httpx<1,>=0.23.0->openai) (0.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (0.7.0)
+Requirement already satisfied: pydantic-core==2.33.2 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (2.33.2)
+Requirement already satisfied: typing-inspection>=0.4.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (0.4.1)
+Requirement already satisfied: colorama in c:\users\hp\my-quiz-app\venv\lib\site-packages (from tqdm>4->openai) (0.4.6)
+Using cached openai-1.109.1-py3-none-any.whl (948 kB)
+Installing collected packages: openai
+  Attempting uninstall: openai
+    Found existing installation: openai 0.28.0
+    Uninstalling openai-0.28.0:
+      Successfully uninstalled openai-0.28.0
+Successfully installed openai-1.109.1
+
+(venv) C:\Users\hp\my-quiz-app>pip show openai
+Name: openai
+Version: 1.109.1
+Summary: The official Python library for the openai API
+Home-page: https://github.com/openai/openai-python
+Author:
+Author-email: OpenAI <support@openai.com>
+License: Apache-2.0
+Location: C:\Users\hp\my-quiz-app\venv\Lib\site-packages
+Requires: anyio, distro, httpx, jiter, pydantic, sniffio, tqdm, typing-extensions
+Required-by:
+
+(venv) C:\Users\hp\my-quiz-app>python main.py
+Hello! How can I assist you today?
+=== Dynamic Quiz App ===
+Enter a topic (e.g., Python, Math, History): math
+Enter level (beginner/intermediate/advanced): beginner
+
+🎯 Generating questions on 'math' (beginner level)... Please wait...
+
+⚠️ Could not parse AI response. Raw output:
+```json
+[
+  {
+    "question": "What is 5 + 3?",
+    "options": ["A. 6", "B. 7", "C. 8", "D. 9"],
+    "answer": "C. 8"
+  },
+  {
+    "question": "What is 10 - 4?",
+    "options": ["A. 5", "B. 6", "C. 7", "D. 8"],
+    "answer": "B. 6"
+  },
+  {
+    "question": "What is 3 x 4?",
+    "options": ["A. 10", "B. 11", "C. 12", "D. 13"],
+    "answer": "C. 12"
+  },
+  {
+    "question": "What is 15 ÷ 3?",
+    "options": ["A. 4", "B. 5", "C. 6", "D. 7"],
+    "answer": "B. 5"
+  },
+  {
+    "question": "What is the value of 2^3?",
+    "options": ["A. 6", "B. 7", "C. 8", "D. 9"],
+    "answer": "C. 8"
+  }
+]
+```
+No questions generated. Please try again.
+
+Thank you for playing! 🎉
+
+(venv) C:\Users\hp\my-quiz-app>python main1.py
+  File "C:\Users\hp\my-quiz-app\main1.py", line 184
+    score = 0
+IndentationError: unexpected indent
+
+(venv) C:\Users\hp\my-quiz-app>python main.py
+=== Dynamic Quiz App ===
+Enter a topic (e.g., Python, Math, History): math
+Enter level (beginner/intermediate/advanced): beginner
+
+🎯 Generating questions on 'math' (beginner level)... Please wait...
+
+⚠️ Error calling OpenAI API: Error code: 401 - {'error': {'message': 'Incorrect API key provided: openai_api. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+No questions generated. Please try again.
+
+(venv) C:\Users\hp\my-quiz-app>python main.py
+=== Dynamic Quiz App ===
+Enter a topic (e.g., Python, Math, History): math
+Enter level (beginner/intermediate/advanced): beginner
+
+🎯 Generating questions on 'math' (beginner level)... Please wait...
+
+⚠️ Could not parse AI response. Raw output:
+```json
+[
+  {
+    "question": "What is 5 + 3?",
+    "options": ["A. 6", "B. 7", "C. 8", "D. 9"],
+    "answer": "C. 8"
+  },
+  {
+    "question": "What is 10 - 4?",
+    "options": ["A. 5", "B. 6", "C. 7", "D. 8"],
+    "answer": "B. 6"
+  },
+  {
+    "question": "What is 3 x 4?",
+    "options": ["A. 10", "B. 11", "C. 12", "D. 13"],
+    "answer": "C. 12"
+  },
+  {
+    "question": "What is 15 ÷ 3?",
+    "options": ["A. 4", "B. 5", "C. 6", "D. 7"],
+    "answer": "B. 5"
+  },
+  {
+    "question": "What is the value of 2²?",
+    "options": ["A. 1", "B. 2", "C. 4", "D. 8"],
+    "answer": "C. 4"
+  }
+]
+```
+No questions generated. Please try again.
+
+(venv) C:\Users\hp\my-quiz-app>python main2.py
+python: can't open file 'C:\\Users\\hp\\my-quiz-app\\main2.py': [Errno 2] No such file or directory
+
+(venv) C:\Users\hp\my-quiz-app>python main4.py
+
+=== Online Quiz App ===
+1. Teacher - Create Quiz (AI-generated)
+2. Teacher - View Results
+3. Student - Take Quiz
+4. Exit
+Enter your choice: 1
+Enter quiz topic: celebraty
+Enter difficulty (beginner/intermediate/advanced): beginner
+Enter number of questions: 33
+
+🎯 Generating questions using AI... Please wait...
+⚠️ OpenAI API error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+❌ Failed to generate questions. Try again.
+
+=== Online Quiz App ===
+1. Teacher - Create Quiz (AI-generated)
+2. Teacher - View Results
+3. Student - Take Quiz
+4. Exit
+Enter your choice: 4
+Thank you for using the quiz app! 🎉
+
+(venv) C:\Users\hp\my-quiz-app>python main4.py
+
+=== Online Quiz App ===
+1. Teacher - Create Quiz (AI-generated)
+2. Teacher - View Results
+3. Student - Take Quiz
+4. Exit
+Enter your choice: 1
+Enter quiz topic: math
+Enter difficulty (beginner/intermediate/advanced): beginner
+Enter number of questions: 3
+
+🎯 Generating questions using AI... Please wait...
+
+✅ Quiz created successfully! Quiz ID: quiz3459
+
+=== Online Quiz App ===
+1. Teacher - Create Quiz (AI-generated)
+2. Teacher - View Results
+3. Student - Take Quiz
+4. Exit
+Enter your choice: 3
+Enter your name: santhosh
+Enter Quiz ID: quiz3459
+
+Starting Quiz on 'math' (beginner level)
+
+Q1: What is 5 + 3?
+A. 7
+B. 9
+C. 8
+D. 6
+Your answer (A/B/C/D): c
+✅ Correct!
+
+Q2: What is the value of 10 - 4?
+A. 6
+B. 5
+C. 7
+D. 8
+Your answer (A/B/C/D): a
+✅ Correct!
+
+Q3: What is 3 x 4?
+A. 13
+B. 12
+C. 11
+D. 10
+Your answer (A/B/C/D): b
+✅ Correct!
+
+🏆 santhosh, your score: 3/3
+
+=== Online Quiz App ===
+1. Teacher - Create Quiz (AI-generated)
+2. Teacher - View Results
+3. Student - Take Quiz
+4. Exit
+Enter your choice: 3
+Enter your name: nag
+Enter Quiz ID: quiz3459
+
+Starting Quiz on 'math' (beginner level)
+
+Q1: What is 3 x 4?
+A. 13
+B. 11
+C. 12
+D. 10
+Your answer (A/B/C/D): c
+✅ Correct!
+
+Q2: What is 5 + 3?
+A. 7
+B. 8
+C. 6
+D. 9
+Your answer (A/B/C/D): b
+✅ Correct!
+
+Q3: What is the value of 10 - 4?
+A. 8
+B. 6
+C. 5
+D. 7
+Your answer (A/B/C/D): b
+✅ Correct!
+
+🏆 nag, your score: 3/3
+
+=== Online Quiz App ===
+1. Teacher - Create Quiz (AI-generated)
+2. Teacher - View Results
+3. Student - Take Quiz
+4. Exit
+Enter your choice: 2
+
+=== Quiz Results ===
+santhosh: Quiz ID quiz3459 - Score 3/3
+ss: Quiz ID quiz7398 - Score 1/2
+santhsoh: Quiz ID quiz4095 - Score 2/4
+sant: Quiz ID quiz5407 - Score 4/4
+nag: Quiz ID quiz3459 - Score 3/3
+
+=== Online Quiz App ===
+1. Teacher - Create Quiz (AI-generated)
+2. Teacher - View Results
+3. Student - Take Quiz
+4. Exit
+Enter your choice: 4
+Thank you for using the quiz app! 🎉
+
+(venv) C:\Users\hp\my-quiz-app>pip install typer[all] rich openai
+Collecting rich
+  Using cached rich-14.1.0-py3-none-any.whl.metadata (18 kB)
+Requirement already satisfied: openai in c:\users\hp\my-quiz-app\venv\lib\site-packages (1.109.1)
+Collecting typer[all]
+  Downloading typer-0.19.2-py3-none-any.whl.metadata (16 kB)
+WARNING: typer 0.19.2 does not provide the extra 'all'
+Collecting click>=8.0.0 (from typer[all])
+  Using cached click-8.3.0-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from typer[all]) (4.15.0)
+Collecting shellingham>=1.3.0 (from typer[all])
+  Using cached shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting markdown-it-py>=2.2.0 (from rich)
+  Using cached markdown_it_py-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich)
+  Using cached pygments-2.19.2-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: anyio<5,>=3.5.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (4.11.0)
+Requirement already satisfied: distro<2,>=1.7.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (1.9.0)
+Requirement already satisfied: httpx<1,>=0.23.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (0.28.1)
+Requirement already satisfied: jiter<1,>=0.4.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (0.11.0)
+Requirement already satisfied: pydantic<3,>=1.9.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (2.11.9)
+Requirement already satisfied: sniffio in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (1.3.1)
+Requirement already satisfied: tqdm>4 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (4.67.1)
+Requirement already satisfied: idna>=2.8 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from anyio<5,>=3.5.0->openai) (3.10)
+Requirement already satisfied: certifi in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpx<1,>=0.23.0->openai) (2025.8.3)
+Requirement already satisfied: httpcore==1.* in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpx<1,>=0.23.0->openai) (1.0.9)
+Requirement already satisfied: h11>=0.16 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpcore==1.*->httpx<1,>=0.23.0->openai) (0.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (0.7.0)
+Requirement already satisfied: pydantic-core==2.33.2 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (2.33.2)
+Requirement already satisfied: typing-inspection>=0.4.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (0.4.1)
+Requirement already satisfied: colorama in c:\users\hp\my-quiz-app\venv\lib\site-packages (from click>=8.0.0->typer[all]) (0.4.6)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich)
+  Using cached mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading typer-0.19.2-py3-none-any.whl (46 kB)
+Using cached rich-14.1.0-py3-none-any.whl (243 kB)
+Using cached pygments-2.19.2-py3-none-any.whl (1.2 MB)
+Using cached click-8.3.0-py3-none-any.whl (107 kB)
+Using cached markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+Using cached mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Using cached shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Installing collected packages: shellingham, pygments, mdurl, click, markdown-it-py, rich, typer
+Successfully installed click-8.3.0 markdown-it-py-4.0.0 mdurl-0.1.2 pygments-2.19.2 rich-14.1.0 shellingham-1.5.4 typer-0.19.2
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper.py
+Usage: mainTyper.py [OPTIONS] COMMAND [ARGS]...
+Try 'mainTyper.py --help' for help.
+┌─ Error ─────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Missing command.                                                                                                    │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper.py --help
+
+ Usage: mainTyper.py [OPTIONS] COMMAND [ARGS]...
+
+┌─ Options ───────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ --install-completion          Install completion for the current shell.                                             │
+│ --show-completion             Show completion for the current shell, to copy it or customize the installation.      │
+│ --help                        Show this message and exit.                                                           │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌─ Commands ──────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ create-quiz    Teacher: Create a new quiz using AI                                                                  │
+│ view-results   Teacher: View quiz results                                                                           │
+│ take-quiz      Student: Take a quiz                                                                                 │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper.py create-quiz
+Quiz topic: health
+Difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 4
+
+🎯 Generating questions using AI... Please wait...
+
+✅ Quiz created successfully! Quiz ID: quiz5634
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper.py take-quiz
+Enter your name: santhsoh
+Enter Quiz ID: quiz5634
+
+Starting Quiz on 'health' (beginner level)
+
+Q1: What vitamin is primarily obtained from sunlight?
+A. Vitamin C
+B. Vitamin D
+C. Vitamin A
+D. Vitamin B12
+Your answer (A/B/C/D): b
+✅ Correct!
+
+Q2: What is the recommended amount of physical activity for adults per week?
+A. 30 minutes
+B. 60 minutes
+C. 150 minutes
+D. 300 minutes
+Your answer (A/B/C/D): c
+✅ Correct!
+
+Q3: Which of the following is a healthy source of fat?
+A. Lard
+B. Margarine
+C. Olive oil
+D. Butter
+Your answer (A/B/C/D): d
+❌ Wrong! Correct answer: C. Olive oil
+
+Q4: Which food group is a good source of protein?
+A. Meat
+B. Fruits
+C. Grains
+D. Vegetables
+Your answer (A/B/C/D): a
+✅ Correct!
+
+🏆 santhsoh, your score: 3/4
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper.py view-results
+         Quiz Results
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ santhosh │ quiz3459 │ 3/3   │
+│ ss       │ quiz7398 │ 1/2   │
+│ santhsoh │ quiz5634 │ 3/4   │
+│ sant     │ quiz5407 │ 4/4   │
+│ nag      │ quiz3459 │ 3/3   │
+└──────────┴──────────┴───────┘
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper2.py
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 1
+Enter topic: lovelife
+Enter difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 3
+⏳ Generating quiz...
+❌ AI generation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your
+plan and billing details. For more information on this error, read the docs:
+https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code':
+'insufficient_quota'}}
+❌ Could not create quiz.
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 4
+👋 Goodbye!
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper2.py
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 1
+Enter topic: love
+Enter difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 3
+⏳ Generating quiz...
+❌ AI generation failed: Expecting value: line 1 column 1 (char 0)
+❌ Could not create quiz.
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 4
+👋 Goodbye!
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper2.py
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 1
+Enter topic: india
+Enter difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 4
+⏳ Generating quiz...
+❌ AI generation failed: Expecting value: line 1 column 1 (char 0)
+❌ Could not create quiz.
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 4
+👋 Goodbye!
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper2.py
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 1
+Enter topic: india
+Enter difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 3
+⏳ Generating quiz...
+✅ Quiz created! ID: quiz9726
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 2
+Enter your name: name1
+Enter Quiz ID: quiz9726
+┌──────────────────────────┐
+│ 📘 india (beginner) Quiz │
+└──────────────────────────┘
+
+Q1: What is the official currency of India?
+A. Rupee
+B. Euro
+C. Dollar
+D. Pound
+Your answer (A/B/C/D): 3
+❌ Wrong. Correct: A. Rupee
+
+Q2: Which is the national animal of India?
+A. Lion
+B. Peacock
+C. Tiger
+D. Elephant
+Your answer (A/B/C/D): r
+❌ Wrong. Correct: C. Tiger
+
+Q3: What is the capital city of India?
+A. Mumbai
+B. Kolkata
+C. Bangalore
+D. New Delhi
+Your answer (A/B/C/D): e
+❌ Wrong. Correct: D. New Delhi
+
+🏆 name1 scored 0/3
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 4
+👋 Goodbye!
+
+(venv) C:\Users\hp\my-quiz-app>python main.py dashboard
+=== Dynamic Quiz App ===
+Enter a topic (e.g., Python, Math, History): Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\main.py", line 99, in <module>
+    topic = input("Enter a topic (e.g., Python, Math, History): ")
+KeyboardInterrupt
+^C
+(venv) C:\Users\hp\my-quiz-app>python mainTyper2.py dashboard
+Usage: mainTyper2.py [OPTIONS]
+Try 'mainTyper2.py --help' for help.
+┌─ Error ─────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Got unexpected extra argument (dashboard)                                                                           │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper2.py --help
+
+ Usage: mainTyper2.py [OPTIONS]
+
+┌─ Options ───────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ --install-completion          Install completion for the current shell.                                             │
+│ --show-completion             Show completion for the current shell, to copy it or customize the installation.      │
+│ --help                        Show this message and exit.                                                           │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+(venv) C:\Users\hp\my-quiz-app>python mainTyper2.py
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 3
+         Quiz Results
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ santhosh │ quiz3459 │ 3/3   │
+│ ss       │ quiz7398 │ 1/2   │
+│ santhsoh │ quiz5634 │ 3/4   │
+│ sant     │ quiz5407 │ 4/4   │
+│ nag      │ quiz3459 │ 3/3   │
+│ name1    │ quiz9726 │ 0/3   │
+└──────────┴──────────┴───────┘
+┌─────────────────────────────┐
+│ Quiz App Dashboard          │
+│                             │
+│ 1. 📝 Create Quiz (Teacher) │
+│ 2. 🎯 Take Quiz (Student)   │
+│ 3. 📊 View Results          │
+│ 4. ❌ Exit                  │
+└─────────────────────────────┘
+Choose option (1-4): 4
+👋 Goodbye!
+
+(venv) C:\Users\hp\my-quiz-app>pip install typer[all] rich openai mysql-connector-python
+Requirement already satisfied: rich in c:\users\hp\my-quiz-app\venv\lib\site-packages (14.1.0)
+Requirement already satisfied: openai in c:\users\hp\my-quiz-app\venv\lib\site-packages (1.109.1)
+Requirement already satisfied: mysql-connector-python in c:\users\hp\my-quiz-app\venv\lib\site-packages (9.4.0)
+Requirement already satisfied: typer[all] in c:\users\hp\my-quiz-app\venv\lib\site-packages (0.19.2)
+WARNING: typer 0.19.2 does not provide the extra 'all'
+Requirement already satisfied: click>=8.0.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from typer[all]) (8.3.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from typer[all]) (4.15.0)
+Requirement already satisfied: shellingham>=1.3.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from typer[all]) (1.5.4)
+Requirement already satisfied: markdown-it-py>=2.2.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from rich) (4.0.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from rich) (2.19.2)
+Requirement already satisfied: anyio<5,>=3.5.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (4.11.0)
+Requirement already satisfied: distro<2,>=1.7.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (1.9.0)
+Requirement already satisfied: httpx<1,>=0.23.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (0.28.1)
+Requirement already satisfied: jiter<1,>=0.4.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (0.11.0)
+Requirement already satisfied: pydantic<3,>=1.9.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (2.11.9)
+Requirement already satisfied: sniffio in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (1.3.1)
+Requirement already satisfied: tqdm>4 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from openai) (4.67.1)
+Requirement already satisfied: idna>=2.8 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from anyio<5,>=3.5.0->openai) (3.10)
+Requirement already satisfied: certifi in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpx<1,>=0.23.0->openai) (2025.8.3)
+Requirement already satisfied: httpcore==1.* in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpx<1,>=0.23.0->openai) (1.0.9)
+Requirement already satisfied: h11>=0.16 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from httpcore==1.*->httpx<1,>=0.23.0->openai) (0.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (0.7.0)
+Requirement already satisfied: pydantic-core==2.33.2 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (2.33.2)
+Requirement already satisfied: typing-inspection>=0.4.0 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from pydantic<3,>=1.9.0->openai) (0.4.1)
+Requirement already satisfied: colorama in c:\users\hp\my-quiz-app\venv\lib\site-packages (from click>=8.0.0->typer[all]) (0.4.6)
+Requirement already satisfied: mdurl~=0.1 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from markdown-it-py>=2.2.0->rich) (0.1.2)
+
+(venv) C:\Users\hp\my-quiz-app>python mainSql.py
+Welcome to MySQL Quiz App
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 1
+Register New User
+Enter username: santhosh
+Enter password:
+Role (teacher/student): teacher
+✅ User 'santhosh' registered as teacher
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: santhosh
+Password:
+✅ Logged in as teacher 'santhosh'
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 1
+Enter topic: java
+Enter difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 3
+⏳ Generating quiz...
+✅ Quiz created! Quiz ID: quiz8767
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+No results yet
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 4
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: student1
+Password:
+❌ Invalid username or password
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: santhsoh
+Password:
+❌ Invalid username or password
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: santhosh
+Password:
+✅ Logged in as teacher 'santhosh'
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 4
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 1
+Register New User
+Enter username: student1
+Enter password:
+Role (teacher/student): student
+✅ User 'student1' registered as student
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: student1
+Password:
+✅ Logged in as student 'student1'
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 1
+Enter Quiz ID: quiz8767
+┌─────────────────────────┐
+│ 📘 java (beginner) Quiz │
+└─────────────────────────┘
+
+Q1: What is the output of System.out.println(5 + 5);?
+A. 10
+B. 55
+C. Error
+D. 5 + 5
+Your answer (A/B/C/D): a
+✅ Correct!
+
+Q2: Which of the following is a valid Java data type?
+A. float64
+B. char
+C. decimal
+D. string
+Your answer (A/B/C/D): a
+❌ Wrong. Correct: B. char
+
+Q3: What is the correct way to declare a variable in Java?
+A. number1 int;
+B. int number1;
+C. int number 1;
+D. int 1number;
+Your answer (A/B/C/D): b
+✅ Correct!
+
+🏆 student1 scored 2/3
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 2
+        🏆 Leaderboard
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ student1 │ quiz8767 │ 2/3   │
+└──────────┴──────────┴───────┘
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 3
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 1
+Register New User
+Enter username: student2
+Enter password:
+Role (teacher/student): student
+✅ User 'student2' registered as student
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: student2
+Password:
+✅ Logged in as student 'student2'
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 1
+Enter Quiz ID: quiz8767
+┌─────────────────────────┐
+│ 📘 java (beginner) Quiz │
+└─────────────────────────┘
+
+Q1: What is the output of System.out.println(5 + 5);?
+A. 5 + 5
+B. 55
+C. 10
+D. Error
+Your answer (A/B/C/D): a
+❌ Wrong. Correct: C. 10
+
+Q2: Which of the following is a valid Java data type?
+A. decimal
+B. string
+C. char
+D. float64
+Your answer (A/B/C/D): c
+✅ Correct!
+
+Q3: What is the correct way to declare a variable in Java?
+A. int number 1;
+B. number1 int;
+C. int number1;
+D. int 1number;
+Your answer (A/B/C/D): c
+✅ Correct!
+
+🏆 student2 scored 2/3
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 2
+        🏆 Leaderboard
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ student1 │ quiz8767 │ 2/3   │
+│ student2 │ quiz8767 │ 2/3   │
+└──────────┴──────────┴───────┘
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 3
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 3
+👋 Goodbye!
+
+(venv) C:\Users\hp\my-quiz-app>python mainSql.py
+Welcome to MySQL Quiz App
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 1
+Register New User
+Enter username: teacher2
+Enter password:
+Role (teacher/student): teacher
+✅ User 'teacher2' registered as teacher
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: teacher2
+Password:
+✅ Logged in as teacher 'teacher2'
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 1
+Enter topic: python
+Enter difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 3
+⏳ Generating quiz...
+✅ Quiz created! Quiz ID: quiz1680
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+        📊 Quiz Results
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ student1 │ quiz8767 │ 2/3   │
+│ student2 │ quiz8767 │ 2/3   │
+└──────────┴──────────┴───────┘
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 4
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 1
+Register New User
+Enter username: student3
+Enter password:
+Role (teacher/student): student
+✅ User 'student3' registered as student
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: student3
+Password:
+✅ Logged in as student 'student3'
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 1
+Enter Quiz ID: quiz1680
+┌───────────────────────────┐
+│ 📘 python (beginner) Quiz │
+└───────────────────────────┘
+
+Q1: Which of the following is used to comment in Python?
+A. // comment
+B. # comment
+C. /* comment */
+D. <!-- comment -->
+Your answer (A/B/C/D): b
+✅ Correct!
+
+Q2: What is the output of print(2 + 3 * 4)?
+A. 18
+B. 26
+C. 20
+D. 14
+Your answer (A/B/C/D): d
+✅ Correct!
+
+Q3: What is the correct way to create a function in Python?
+A. def myFunction():
+B. function myFunction()
+C. myFunction() = function
+D. create myFunction()
+Your answer (A/B/C/D): a
+✅ Correct!
+
+🏆 student3 scored 3/3
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 2
+        🏆 Leaderboard
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ student3 │ quiz1680 │ 3/3   │
+│ student1 │ quiz8767 │ 2/3   │
+│ student2 │ quiz8767 │ 2/3   │
+└──────────┴──────────┴───────┘
+┌───────────────────┐
+│ Student Menu      │
+│                   │
+│ 1. 🎯 Take Quiz   │
+│ 2. 🏆 Leaderboard │
+│ 3. 🔙 Logout      │
+└───────────────────┘
+Choose option (1-3): 3
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 3
+👋 Goodbye!
+
+(venv) C:\Users\hp\my-quiz-app>python mainSql.py
+Welcome to MySQL Quiz App
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: teacher2
+Password:
+✅ Logged in as teacher 'teacher2'
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+┌───────────────────────────────────────── Traceback (most recent call last) ─────────────────────────────────────────┐
+│ C:\Users\hp\my-quiz-app\mainSql.py:259 in dashboard                                                                 │
+│                                                                                                                     │
+│   256 │   │   │   │   │   if opt == "1":                                                                            │
+│   257 │   │   │   │   │   │   create_quiz()                                                                         │
+│   258 │   │   │   │   │   elif opt == "2":                                                                          │
+│ > 259 │   │   │   │   │   │   view_results()                                                                        │
+│   260 │   │   │   │   │   elif opt == "3":                                                                          │
+│   261 │   │   │   │   │   │   view_leaderboard()                                                                    │
+│   262 │   │   │   │   │   elif opt == "4":                                                                          │
+│                                                                                                                     │
+│ ┌─────────────────────────────────────────── locals ───────────────────────────────────────────┐                    │
+│ │ choice = '2'                                                                                 │                    │
+│ │    opt = '2'                                                                                 │                    │
+│ │   user = {                                                                                   │                    │
+│ │          │   'username': 'teacher2',                                                         │                    │
+│ │          │   'password': '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92', │                    │
+│ │          │   'role': 'teacher'                                                               │                    │
+│ │          }                                                                                   │                    │
+│ └──────────────────────────────────────────────────────────────────────────────────────────────┘                    │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+TypeError: view_results() missing 1 required positional argument: 'teacher_username'
+
+(venv) C:\Users\hp\my-quiz-app>python mainSq2.py
+python: can't open file 'C:\\Users\\hp\\my-quiz-app\\mainSq2.py': [Errno 2] No such file or directory
+
+(venv) C:\Users\hp\my-quiz-app>python mainSql2.py
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\mysql\connector\connection_cext.py", line 354, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+_mysql_connector.MySQLInterfaceError: Access denied for user 'your_mysql_user'@'localhost' (using password: YES)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\mainSql2.py", line 23, in <module>
+    db = mysql.connector.connect(
+        host="localhost",
+    ...<2 lines>...
+        database="quiz_app"
+    )
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\mysql\connector\connection_cext.py", line 142, in __init__
+    self.connect(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\mysql\connector\abstracts.py", line 1604, in connect
+    self._open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\mysql\connector\connection_cext.py", line 360, in _open_connection
+    raise get_mysql_exception(
+        err.errno, msg=err.msg, sqlstate=err.sqlstate
+    ) from err
+mysql.connector.errors.ProgrammingError: 1045 (28000): Access denied for user 'your_mysql_user'@'localhost' (using password: YES)
+
+(venv) C:\Users\hp\my-quiz-app>python mainSql2.py
+Welcome to MySQL Quiz App
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: techer2
+Password:
+❌ Invalid username or password
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): teacher2
+Invalid choice
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: teacher2
+Password:
+✅ Logged in as teacher 'teacher2'
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+No results for your quizzes yet
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 1
+Enter topic: animals
+Enter difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 4
+⏳ Generating quiz...
+✅ Quiz created! Quiz ID: quiz9136
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+No results for your quizzes yet
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 3
+Your Quizzes:
+quiz9136: animals
+Enter Quiz ID to see leaderboard: quiz9136
+No leaderboard data yet for this quiz
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 4
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: student2
+Password:
+✅ Logged in as student 'student2'
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 1
+Enter Quiz ID: quiz9136
+┌────────────────────────────┐
+│ 📘 animals (beginner) Quiz │
+└────────────────────────────┘
+
+Q1: What is the largest land animal?
+A. Lion
+B. Elephant
+C. Giraffe
+D. Hippopotamus
+Your answer (A/B/C/D): b
+✅ Correct!
+
+Q2: Which animal is known for its ability to change color?
+A. Parrot
+B. Cat
+C. Dog
+D. Chameleon
+Your answer (A/B/C/D): d
+✅ Correct!
+
+Q3: Which of these animals can fly?
+A. Shark
+B. Sparrow
+C. Lion
+D. Elephant
+Your answer (A/B/C/D): b
+✅ Correct!
+
+Q4: What type of animal is a frog?
+A. Mammal
+B. Amphibian
+C. Fish
+D. Reptile
+Your answer (A/B/C/D): b
+✅ Correct!
+
+🏆 student2 scored 4/4
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 2
+Enter Quiz ID to see leaderboard: quiz9136
+ 🏆 Leaderboard for
+   Quiz quiz9136
+┌──────────┬───────┐
+│ Student  │ Score │
+├──────────┼───────┤
+│ student2 │ 4/4   │
+└──────────┴───────┘
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 3
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: student3
+Password:
+✅ Logged in as student 'student3'
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 1
+Enter Quiz ID: quiz9136
+┌────────────────────────────┐
+│ 📘 animals (beginner) Quiz │
+└────────────────────────────┘
+
+Q1: What type of animal is a frog?
+A. Reptile
+B. Fish
+C. Mammal
+D. Amphibian
+Your answer (A/B/C/D): a
+❌ Wrong. Correct: D. Amphibian
+
+Q2: What is the largest land animal?
+A. Hippopotamus
+B. Lion
+C. Elephant
+D. Giraffe
+Your answer (A/B/C/D): c
+✅ Correct!
+
+Q3: Which of these animals can fly?
+A. Elephant
+B. Shark
+C. Sparrow
+D. Lion
+Your answer (A/B/C/D): c
+✅ Correct!
+
+Q4: Which animal is known for its ability to change color?
+A. Chameleon
+B. Dog
+C. Cat
+D. Parrot
+Your answer (A/B/C/D): a
+✅ Correct!
+
+🏆 student3 scored 3/4
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 2
+Enter Quiz ID to see leaderboard: quiz9136
+ 🏆 Leaderboard for
+   Quiz quiz9136
+┌──────────┬───────┐
+│ Student  │ Score │
+├──────────┼───────┤
+│ student2 │ 4/4   │
+│ student3 │ 3/4   │
+└──────────┴───────┘
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 3
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: teacher2
+Password:
+✅ Logged in as teacher 'teacher2'
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+   📊 Results for teacher2's
+            Quizzes
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ student2 │ quiz9136 │ 4/4   │
+│ student3 │ quiz9136 │ 3/4   │
+└──────────┴──────────┴───────┘
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 3
+Your Quizzes:
+quiz9136: animals
+Enter Quiz ID to see leaderboard: quiz9136
+ 🏆 Leaderboard for
+   Quiz quiz9136
+┌──────────┬───────┐
+│ Student  │ Score │
+├──────────┼───────┤
+│ student2 │ 4/4   │
+│ student3 │ 3/4   │
+└──────────┴───────┘
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 1
+Enter topic: landanimals
+Enter difficulty (beginner/intermediate/advanced): beginner
+Number of questions: 4
+⏳ Generating quiz...
+✅ Quiz created! Quiz ID: quiz5676
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+   📊 Results for teacher2's
+            Quizzes
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ student2 │ quiz9136 │ 4/4   │
+│ student3 │ quiz9136 │ 3/4   │
+└──────────┴──────────┴───────┘
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 3
+Your Quizzes:
+quiz5676: landanimals
+quiz9136: animals
+Enter Quiz ID to see leaderboard: quiz5676
+No leaderboard data yet for this quiz
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 4
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: student3
+Password:
+✅ Logged in as student 'student3'
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 1
+Enter Quiz ID: quiz5676
+┌────────────────────────────────┐
+│ 📘 landanimals (beginner) Quiz │
+└────────────────────────────────┘
+
+Q1: Which animal is known for its ability to climb trees and has a long tail?
+A. Monkey
+B. Cat
+C. Dog
+D. Kangaroo
+Your answer (A/B/C/D): a
+✅ Correct!
+
+Q2: What is the largest land animal?
+A. Bear
+B. Hippopotamus
+C. Rhino
+D. Elephant
+Your answer (A/B/C/D): d
+✅ Correct!
+
+Q3: Which of the following animals is known as the king of the jungle?
+A. Lion
+B. Giraffe
+C. Tiger
+D. Elephant
+Your answer (A/B/C/D): a
+✅ Correct!
+
+Q4: What type of animal is a cheetah?
+A. Insectivore
+B. Herbivore
+C. Carnivore
+D. Omnivore
+Your answer (A/B/C/D): c
+✅ Correct!
+
+🏆 student3 scored 4/4
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 2
+Enter Quiz ID to see leaderboard: quiz5676
+ 🏆 Leaderboard for
+   Quiz quiz5676
+┌──────────┬───────┐
+│ Student  │ Score │
+├──────────┼───────┤
+│ student3 │ 4/4   │
+└──────────┴───────┘
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 1
+Enter Quiz ID: quiz5676
+┌────────────────────────────────┐
+│ 📘 landanimals (beginner) Quiz │
+└────────────────────────────────┘
+
+Q1: What type of animal is a cheetah?
+A. Omnivore
+B. Carnivore
+C. Herbivore
+D. Insectivore
+Your answer (A/B/C/D): b
+✅ Correct!
+
+Q2: What is the largest land animal?
+A. Hippopotamus
+B. Rhino
+C. Elephant
+D. Bear
+Your answer (A/B/C/D): a
+❌ Wrong. Correct: C. Elephant
+
+Q3: Which animal is known for its ability to climb trees and has a long tail?
+A. Dog
+B. Monkey
+C. Kangaroo
+D. Cat
+Your answer (A/B/C/D): a
+❌ Wrong. Correct: B. Monkey
+
+Q4: Which of the following animals is known as the king of the jungle?
+A. Elephant
+B. Lion
+C. Giraffe
+D. Tiger
+Your answer (A/B/C/D): a
+❌ Wrong. Correct: B. Lion
+
+🏆 student3 scored 1/4
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 2
+Enter Quiz ID to see leaderboard: quiz5676
+ 🏆 Leaderboard for
+   Quiz quiz5676
+┌──────────┬───────┐
+│ Student  │ Score │
+├──────────┼───────┤
+│ student3 │ 1/4   │
+└──────────┴───────┘
+┌────────────────────────┐
+│ Student Menu           │
+│                        │
+│ 1. 🎯 Take Quiz        │
+│ 2. 🏆 View Leaderboard │
+│ 3. 🔙 Logout           │
+└────────────────────────┘
+Choose option (1-3): 3
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 2
+Login
+Username: teacher2
+Password:
+✅ Logged in as teacher 'teacher2'
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+   📊 Results for teacher2's
+            Quizzes
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ student3 │ quiz5676 │ 1/4   │
+│ student2 │ quiz9136 │ 4/4   │
+│ student3 │ quiz9136 │ 3/4   │
+└──────────┴──────────┴───────┘
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 2
+   📊 Results for teacher2's
+            Quizzes
+┌──────────┬──────────┬───────┐
+│ Student  │ Quiz ID  │ Score │
+├──────────┼──────────┼───────┤
+│ student3 │ quiz5676 │ 1/4   │
+│ student2 │ quiz9136 │ 4/4   │
+│ student3 │ quiz9136 │ 3/4   │
+└──────────┴──────────┴───────┘
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 3
+Your Quizzes:
+quiz5676: landanimals
+quiz9136: animals
+Enter Quiz ID to see leaderboard: quiz5676
+ 🏆 Leaderboard for
+   Quiz quiz5676
+┌──────────┬───────┐
+│ Student  │ Score │
+├──────────┼───────┤
+│ student3 │ 1/4   │
+└──────────┴───────┘
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 3
+Your Quizzes:
+quiz5676: landanimals
+quiz9136: animals
+Enter Quiz ID to see leaderboard: quiz9136
+ 🏆 Leaderboard for
+   Quiz quiz9136
+┌──────────┬───────┐
+│ Student  │ Score │
+├──────────┼───────┤
+│ student2 │ 4/4   │
+│ student3 │ 3/4   │
+└──────────┴───────┘
+┌────────────────────┐
+│ Teacher Menu       │
+│                    │
+│ 1. 📝 Create Quiz  │
+│ 2. 📊 View Results │
+│ 3. 🏆 Leaderboard  │
+│ 4. 🔙 Logout       │
+└────────────────────┘
+Choose option (1-4): 4
+┌─────────────────────┐
+│ Main Menu           │
+│                     │
+│ 1. 📝 Register User │
+│ 2. 🔑 Login         │
+│ 3. ❌ Exit          │
+└─────────────────────┘
+Choose option (1-3): 3
+👋 Goodbye!
+
+(venv) C:\Users\hp\my-quiz-app>pip install Flask==2.3.3
+Collecting Flask==2.3.3
+  Downloading flask-2.3.3-py3-none-any.whl.metadata (3.6 kB)
+Collecting Werkzeug>=2.3.7 (from Flask==2.3.3)
+  Using cached werkzeug-3.1.3-py3-none-any.whl.metadata (3.7 kB)
+Collecting Jinja2>=3.1.2 (from Flask==2.3.3)
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting itsdangerous>=2.1.2 (from Flask==2.3.3)
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Requirement already satisfied: click>=8.1.3 in c:\users\hp\my-quiz-app\venv\lib\site-packages (from Flask==2.3.3) (8.3.0)
+Collecting blinker>=1.6.2 (from Flask==2.3.3)
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Requirement already satisfied: colorama in c:\users\hp\my-quiz-app\venv\lib\site-packages (from click>=8.1.3->Flask==2.3.3) (0.4.6)
+Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->Flask==2.3.3)
+  Downloading markupsafe-3.0.3-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Downloading flask-2.3.3-py3-none-any.whl (96 kB)
+Using cached blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.3-cp313-cp313-win_amd64.whl (15 kB)
+Using cached werkzeug-3.1.3-py3-none-any.whl (224 kB)
+Installing collected packages: MarkupSafe, itsdangerous, blinker, Werkzeug, Jinja2, Flask
+Successfully installed Flask-2.3.3 Jinja2-3.1.6 MarkupSafe-3.0.3 Werkzeug-3.1.3 blinker-1.9.0 itsdangerous-2.2.0
+
+(venv) C:\Users\hp\my-quiz-app>python app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 12:07:16] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:07:16] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:07:16] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:07:16] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:07:27] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:07:27] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:07:28] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:07:39] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:07:39] "GET /teacher HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 156, in teacher_dashboard
+    return render_template("teacher_dashboard.html", quizzes=quizzes)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: teacher_dashboard.html
+127.0.0.1 - - [28/Sep/2025 12:07:39] "GET /teacher?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:07:39] "GET /teacher?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:07:40] "GET /teacher?__debugger__=yes&cmd=resource&f=console.png&s=DbPi6r7gS4xdsqq4sKop HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:07:40] "GET /teacher?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:09:50] "GET /teacher HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 156, in teacher_dashboard
+    return render_template("teacher_dashboard.html", quizzes=quizzes)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: teacher_dashboard.html
+127.0.0.1 - - [28/Sep/2025 12:09:50] "GET /teacher?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 12:09:50] "GET /teacher?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 12:09:50] "GET /teacher?__debugger__=yes&cmd=resource&f=console.png&s=DbPi6r7gS4xdsqq4sKop HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 12:09:50] "GET /teacher?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 12:09:51] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:09:51] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:09:55] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:09:55] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:09:55] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:10:08] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:10:08] "GET /student HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 215, in student_dashboard
+    return render_template("student_dashboard.html", quizzes=quizzes)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: student_dashboard.html
+127.0.0.1 - - [28/Sep/2025 12:10:08] "GET /student?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:10:08] "GET /student?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:10:08] "GET /student?__debugger__=yes&cmd=resource&f=console.png&s=DbPi6r7gS4xdsqq4sKop HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:10:08] "GET /student?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+Exception in thread Thread-1 (serve_forever):
+
+(venv) C:\Users\hp\my-quiz-app>{% extends "base.html" %}
+'{%' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\hp\my-quiz-app>{% block content %}
+'{%' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\hp\my-quiz-app><h2>Login</h2>
+The syntax of the command is incorrect.
+
+(venv) C:\Users\hp\my-quiz-app><form method="POST">
+The syntax of the command is incorrect.
+
+(venv) C:\Users\hp\my-quiz-app>  Username: <input type="text" name="username"><br>
+< was unexpected at this time.
+
+(venv) C:\Users\hp\my-quiz-app>  Password: <input type="password" name="password"><br>
+< was unexpected at this time.
+
+(venv) C:\Users\hp\my-quiz-app>  <button type="submit">Login</button>
+The syntax of the command is incorrect.
+
+(venv) C:\Users\hp\my-quiz-app></form>
+The syntax of the command is incorrect.
+
+(venv) C:\Users\hp\my-quiz-app><a href="{{ url_for('register') }}">Register</a>
+The syntax of the command is incorrect.
+
+(venv) C:\Users\hp\my-quiz-app>{% endblock %}
+'{%' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\hp\my-quiz-app>python app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 12:16:16] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:16:17] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:16:17] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:16:26] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:16:26] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:16:26] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:16:30] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:16:30] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:16:30] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:16:47] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:16:47] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:16:48] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:16:59] "GET /create_quiz HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:17:23] "GET /create_quiz HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:17:27] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:17:27] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:17:27] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:17:40] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:17:40] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:17:40] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:18:02] "GET /leaderboard/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:18:02] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:18:10] "GET /leaderboard/quiz5676 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:18:11] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:19:47] "GET /leaderboard/quiz9136 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:19:47] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:19:52] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:19:54] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:19:54] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:19:54] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:20:08] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:20:08] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:20:08] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:20:19] "GET /leaderboard/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:20:19] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:20:28] "GET /take_quiz/quiz8767 HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 206, in take_quiz_route
+    return render_template("take_quiz.html", quiz=quiz, questions=questions)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\hp\my-quiz-app\templates\base.html", line 28, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 5, in block 'content'
+    {% for i, q in enumerate(questions) %}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\utils.py", line 92, in from_obj
+    if hasattr(obj, "jinja_pass_arg"):
+       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'enumerate' is undefined
+127.0.0.1 - - [28/Sep/2025 12:20:29] "GET /take_quiz/quiz8767?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:20:29] "GET /take_quiz/quiz8767?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:20:29] "GET /take_quiz/quiz8767?__debugger__=yes&cmd=resource&f=console.png&s=lY0EuwYUtHBCHi110anY HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:20:29] "GET /take_quiz/quiz8767?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 12:28:04] "GET /take_quiz/quiz8767 HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 211, in take_quiz_route
+    return render_template("take_quiz.html", quiz=quiz, questions=questions)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\hp\my-quiz-app\templates\base.html", line 28, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 5, in block 'content'
+    {% for i, q in enumerate(questions) %}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\utils.py", line 92, in from_obj
+    if hasattr(obj, "jinja_pass_arg"):
+       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'enumerate' is undefined
+127.0.0.1 - - [28/Sep/2025 12:28:05] "GET /take_quiz/quiz8767?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 12:28:05] "GET /take_quiz/quiz8767?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 12:28:05] "GET /take_quiz/quiz8767?__debugger__=yes&cmd=resource&f=console.png&s=j1c3MJqXBtuuJh0XnVaU HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:28:05] "GET /take_quiz/quiz8767?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 12:28:12] "GET /take_quiz/quiz5676 HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 211, in take_quiz_route
+    return render_template("take_quiz.html", quiz=quiz, questions=questions)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\hp\my-quiz-app\templates\base.html", line 28, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 5, in block 'content'
+    {% for i, q in enumerate(questions) %}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\utils.py", line 92, in from_obj
+    if hasattr(obj, "jinja_pass_arg"):
+       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'enumerate' is undefined
+127.0.0.1 - - [28/Sep/2025 12:28:12] "GET /take_quiz/quiz5676?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:28:12] "GET /take_quiz/quiz5676?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:28:12] "GET /take_quiz/quiz5676?__debugger__=yes&cmd=resource&f=console.png&s=j1c3MJqXBtuuJh0XnVaU HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:28:12] "GET /take_quiz/quiz5676?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+
+(venv) C:\Users\hp\my-quiz-app>python app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 12:28:51] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:28:51] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:28:52] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:28:54] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:28:54] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:28:55] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:29:03] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:29:03] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:29:03] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:29:08] "GET /take_quiz/quiz1680 HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 211, in take_quiz_route
+    return render_template("take_quiz.html", quiz=quiz, questions=questions)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\hp\my-quiz-app\templates\base.html", line 28, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 5, in block 'content'
+    {% for i, q in enumerate(questions) %}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\utils.py", line 92, in from_obj
+    if hasattr(obj, "jinja_pass_arg"):
+       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'enumerate' is undefined
+127.0.0.1 - - [28/Sep/2025 12:29:09] "GET /take_quiz/quiz1680?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:29:09] "GET /take_quiz/quiz1680?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:29:09] "GET /take_quiz/quiz1680?__debugger__=yes&cmd=resource&f=console.png&s=JOm2oaxQNuaeLpf6llaa HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:29:09] "GET /take_quiz/quiz1680?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:30:51] "GET /take_quiz/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:30:51] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:32:54] "GET /take_quiz/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:32:54] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:33:05] "GET /take_quiz/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:33:05] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:37:33] "GET /take_quiz/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:37:33] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:38:39] "POST /take_quiz/quiz1680 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:38:40] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:38:40] "GET /static/style.css HTTP/1.1" 404 -
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+  File "C:\Users\hp\my-quiz-app\app.py", line 183
+    @@app.route("/take_quiz/<quiz_id>", methods=["GET", "POST"])
+     ^
+SyntaxError: invalid syntax
+
+(venv) C:\Users\hp\my-quiz-app>python app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 12:45:21] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:45:21] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:45:21] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:45:25] "GET /take_quiz/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:45:25] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:45:32] "POST /take_quiz/quiz1680 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:45:32] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:45:32] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:45:35] "GET /take_quiz/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:45:35] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:45:40] "POST /take_quiz/quiz1680 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:45:40] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:45:40] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:45:43] "GET /take_quiz/quiz1680 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:45:43] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:46:20] "POST /take_quiz/quiz1680 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:46:20] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:46:21] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:46:55] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:46:55] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:46:55] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:46:58] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:46:58] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:46:58] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:47:11] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:47:11] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:47:11] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:47:14] "GET /register HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 115, in register
+    return render_template("register.html")
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: register.html
+127.0.0.1 - - [28/Sep/2025 12:47:15] "GET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:47:15] "GET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:47:15] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=fmx3LJGU81VGdbx4kQyq HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:47:15] "GET /register?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:47:47] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:47:47] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:47:58] "POST /register HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:47:59] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:47:59] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:48:11] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 12:48:11] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:48:11] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 12:48:12] "GET /create_quiz HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 12:50:18] "GET /create_quiz HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 12:50:22] "GET /create_quiz HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\app.py", line 20, in <module>
+    client = OpenAI(api_key=OPENAI_KEY) if OPENAI_KEY else None
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\openai\_client.py", line 164, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        version=__version__,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        _strict_response_validation=_strict_response_validation,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\openai\_base_client.py", line 864, in __init__
+    self._client = http_client or SyncHttpxClientWrapper(
+                                  ~~~~~~~~~~~~~~~~~~~~~~^
+        base_url=base_url,
+        ^^^^^^^^^^^^^^^^^^
+        # cast to a valid type because mypy doesn't understand our type narrowing
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        timeout=cast(Timeout, timeout),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\openai\_base_client.py", line 794, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\httpx\_client.py", line 688, in __init__
+    self._transport = self._init_transport(
+                      ~~~~~~~~~~~~~~~~~~~~^
+        verify=verify,
+        ^^^^^^^^^^^^^^
+    ...<5 lines>...
+        transport=transport,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\httpx\_client.py", line 731, in _init_transport
+    return HTTPTransport(
+        verify=verify,
+    ...<4 lines>...
+        limits=limits,
+    )
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\httpx\_transports\default.py", line 153, in __init__
+    ssl_context = create_ssl_context(verify=verify, cert=cert, trust_env=trust_env)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\httpx\_config.py", line 40, in create_ssl_context
+    ctx = ssl.create_default_context(cafile=certifi.where())
+  File "C:\Python313\Lib\ssl.py", line 717, in create_default_context
+    context.load_verify_locations(cafile, capath, cadata)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+(venv) C:\Users\hp\my-quiz-app>python app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 13:39:09] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:39:09] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:39:09] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 13:39:10] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 13:39:27] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:39:27] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:39:27] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 13:39:41] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:39:41] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:39:41] "GET /static/style.css HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 13:39:43] "GET /create_quiz HTTP/1.1" 200 -
+
+(venv) C:\Users\hp\my-quiz-app>python app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 13:43:34] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:43:34] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:43:35] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:43:35] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Sep/2025 13:43:39] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:43:39] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:43:39] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:43:46] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:43:46] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:43:46] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:43:57] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:43:57] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:43:57] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:44:00] "GET /create_quiz HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:44:00] "GET /static/style.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 13:48:14] "GET /create_quiz HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:48:15] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:48:41] "POST /create_quiz HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:48:41] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:48:41] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:48:48] "GET /leaderboard/quiz5576 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:48:48] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:48:57] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:48:57] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:48:57] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:49:06] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:49:06] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:49:06] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:49:13] "GET /take_quiz/quiz5576 HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 281, in take_quiz_route
+    return render_template("take_quiz.html", quiz=quiz, questions=questions)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\hp\my-quiz-app\templates\base.html", line 28, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 12, in block 'content'
+    name="question_{{ loop.parent.index0 }}"
+    ^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+jinja2.exceptions.UndefinedError: 'jinja2.runtime.LoopContext object' has no attribute 'parent'
+127.0.0.1 - - [28/Sep/2025 13:49:13] "GET /take_quiz/quiz5576?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:49:13] "GET /take_quiz/quiz5576?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:49:13] "GET /take_quiz/quiz5576?__debugger__=yes&cmd=resource&f=console.png&s=sOQUeSigXBJ5vjA4dcsP HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:49:13] "GET /take_quiz/quiz5576?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:49:23] "GET /take_quiz/quiz5576 HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2213, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2193, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\app.py", line 281, in take_quiz_route
+    return render_template("take_quiz.html", quiz=quiz, questions=questions)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\hp\my-quiz-app\templates\base.html", line 28, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\my-quiz-app\templates\take_quiz.html", line 12, in block 'content'
+    name="question_{{ loop.parent.index0 }}"
+    ^^^^^^
+  File "C:\Users\hp\my-quiz-app\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+jinja2.exceptions.UndefinedError: 'jinja2.runtime.LoopContext object' has no attribute 'parent'
+127.0.0.1 - - [28/Sep/2025 13:49:23] "GET /take_quiz/quiz5576?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:49:23] "GET /take_quiz/quiz5576?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:49:23] "GET /take_quiz/quiz5576?__debugger__=yes&cmd=resource&f=console.png&s=sOQUeSigXBJ5vjA4dcsP HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:50:41] "GET /take_quiz/quiz5576 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:50:41] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:58:51] "GET /take_quiz/quiz5576 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:58:52] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:59:21] "POST /take_quiz/quiz5576 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:59:21] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:59:21] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:59:46] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:59:46] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:59:46] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:59:56] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 13:59:56] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:59:56] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 13:59:59] "GET /leaderboard/quiz5576 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 13:59:59] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:00:05] "GET /create_quiz HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:00:05] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:00:33] "POST /create_quiz HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:00:33] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:00:33] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:00:37] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:00:37] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:00:37] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:00:44] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:00:44] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:00:44] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:00:51] "GET /take_quiz/quiz1194 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:00:51] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:01:44] "POST /take_quiz/quiz1194 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:01:44] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:01:44] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:01:49] "GET /take_quiz/quiz1194 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:01:49] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:03:08] "POST /take_quiz/quiz1194 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:03:08] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:03:08] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:03:27] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:03:27] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:03:27] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:03:35] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:03:35] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:03:35] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:03:37] "GET /leaderboard/quiz1194 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:03:37] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:03:40] "GET /leaderboard/quiz5576 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:03:40] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:04:20] "GET /teacher HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:04:20] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:04:21] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:04:21] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:04:21] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:04:27] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:04:27] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:04:27] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:04:30] "GET /take_quiz/quiz1194 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:04:30] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:04:44] "POST /take_quiz/quiz1194 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:04:44] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:04:44] "GET /static/style.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\hp\\my-quiz-app\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 478-941-076
+127.0.0.1 - - [28/Sep/2025 14:05:55] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:05:55] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:05:58] "GET /take_quiz/quiz1194 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:05:58] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:06:46] "POST /take_quiz/quiz1194 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:06:46] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:06:46] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:06:52] "GET /take_quiz/quiz1194 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:06:52] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:07:09] "POST /take_quiz/quiz1194 HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:07:09] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:07:10] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:11:25] "GET /take_quiz/quiz1194 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:11:26] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:11:30] "GET /logout HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:11:30] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:11:30] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:11:43] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [28/Sep/2025 14:11:43] "GET /student HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:11:43] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [28/Sep/2025 14:11:48] "GET /take_quiz/quiz1194 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Sep/2025 14:11:48] "GET /static/style.css HTTP/1.1" 304 -
+1

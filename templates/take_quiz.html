@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="mb-4">Quiz: {{ quiz.topic }} ({{ quiz.level }})</h2>
+<form method="POST">
+    {# Hidden field containing the exact shuffled questions as JSON so server can score correctly #}
+    <textarea name="shuffled_questions" style="display:none;">{{ questions | tojson }}</textarea>
+
+    {# Render the shuffled questions passed from backend #}
+    {% for q in questions %}
+        {% set qidx = loop.index0 %}
+        <div class="card mb-3 p-3">
+            <h5 class="card-title">Q{{ loop.index }}. {{ q.question }}</h5>
+
+            {% if q.options %}
+                {% for opt in q.options %}
+                    {% set letter = opt.split(". ", 1)[0] %}
+                    <div class="form-check">
+                        <!-- All 4 options share the same name "question_<qidx>" -->
+                        <input class="form-check-input"
+                               type="radio"
+                               name="question_{{ qidx }}"
+                               id="q{{ qidx }}_{{ letter }}"
+                               value="{{ opt }}"> <!-- ✅ FIX: Sending the full option text for comparison -->
+                        <label class="form-check-label" for="q{{ qidx }}_{{ letter }}">
+                            {{ opt }}
+                        </label>
+                    </div>
+                {% endfor %}
+            {% else %}
+                <!-- Text input for subjective questions -->
+                <textarea class="form-control" name="question_{{ qidx }}_text" rows="3"></textarea>
+            {% endif %}
+        </div>
+    {% endfor %}
+
+    <button type="submit" class="btn btn-primary">Submit Quiz</button>
+</form>
+{% endblock %}

@@ -1,0 +1,238 @@
+{
+    "quiz7398": {
+        "topic": "python",
+        "level": "beginner",
+        "questions": [
+            {
+                "question": "What is the correct file extension for Python files?",
+                "options": [
+                    "A. .py",
+                    "B. .python",
+                    "C. .pyt",
+                    "D. .txt"
+                ],
+                "answer": "A. .py"
+            },
+            {
+                "question": "Which of the following is a valid variable name in Python?",
+                "options": [
+                    "A. 1st_variable",
+                    "B. first-variable",
+                    "C. first_variable",
+                    "D. first variable"
+                ],
+                "answer": "C. first_variable"
+            }
+        ]
+    },
+    "quiz4095": {
+        "topic": "history",
+        "level": "beginner",
+        "questions": [
+            {
+                "question": "Who was the first President of the United States?",
+                "options": [
+                    "A. George Washington",
+                    "B. Thomas Jefferson",
+                    "C. Abraham Lincoln",
+                    "D. John Adams"
+                ],
+                "answer": "A. George Washington"
+            },
+            {
+                "question": "What year did the Titanic sink?",
+                "options": [
+                    "A. 1912",
+                    "B. 1905",
+                    "C. 1915",
+                    "D. 1920"
+                ],
+                "answer": "A. 1912"
+            },
+            {
+                "question": "Which ancient civilization built the pyramids?",
+                "options": [
+                    "A. Romans",
+                    "B. Greeks",
+                    "C. Egyptians",
+                    "D. Mayans"
+                ],
+                "answer": "C. Egyptians"
+            },
+            {
+                "question": "Who was known as the 'Maid of Orl\u00e9ans'?",
+                "options": [
+                    "A. Marie Antoinette",
+                    "B. Joan of Arc",
+                    "C. Catherine de Medici",
+                    "D. Cleopatra"
+                ],
+                "answer": "B. Joan of Arc"
+            }
+        ]
+    },
+    "quiz5407": {
+        "topic": "python",
+        "level": "beginner",
+        "questions": [
+            {
+                "question": "What is the correct way to create a variable in Python?",
+                "options": [
+                    "A. var x = 10",
+                    "B. x := 10",
+                    "C. x = 10",
+                    "D. let x = 10"
+                ],
+                "answer": "C. x = 10"
+            },
+            {
+                "question": "Which of the following is a valid list in Python?",
+                "options": [
+                    "A. [1, 2, 3]",
+                    "B. (1, 2, 3)",
+                    "C. {1, 2, 3}",
+                    "D. <1, 2, 3>"
+                ],
+                "answer": "A. [1, 2, 3]"
+            },
+            {
+                "question": "How do you define a function in Python?",
+                "options": [
+                    "A. function myFunc()",
+                    "B. def myFunc():",
+                    "C. func myFunc[]",
+                    "D. myFunc() = function"
+                ],
+                "answer": "B. def myFunc():"
+            },
+            {
+                "question": "Which symbol is used for comments in Python?",
+                "options": [
+                    "A. //",
+                    "B. #",
+                    "C. /*",
+                    "D. --"
+                ],
+                "answer": "B. #"
+            }
+        ]
+    },
+    "quiz3459": {
+        "topic": "math",
+        "level": "beginner",
+        "questions": [
+            {
+                "question": "What is 5 + 3?",
+                "options": [
+                    "A. 6",
+                    "B. 7",
+                    "C. 8",
+                    "D. 9"
+                ],
+                "answer": "C. 8"
+            },
+            {
+                "question": "What is the value of 10 - 4?",
+                "options": [
+                    "A. 5",
+                    "B. 6",
+                    "C. 7",
+                    "D. 8"
+                ],
+                "answer": "B. 6"
+            },
+            {
+                "question": "What is 3 x 4?",
+                "options": [
+                    "A. 10",
+                    "B. 11",
+                    "C. 12",
+                    "D. 13"
+                ],
+                "answer": "C. 12"
+            }
+        ]
+    },
+    "quiz5634": {
+        "topic": "health",
+        "level": "beginner",
+        "questions": [
+            {
+                "question": "What vitamin is primarily obtained from sunlight?",
+                "options": [
+                    "A. Vitamin A",
+                    "B. Vitamin B12",
+                    "C. Vitamin C",
+                    "D. Vitamin D"
+                ],
+                "answer": "D. Vitamin D"
+            },
+            {
+                "question": "Which of the following is a healthy source of fat?",
+                "options": [
+                    "A. Butter",
+                    "B. Olive oil",
+                    "C. Lard",
+                    "D. Margarine"
+                ],
+                "answer": "B. Olive oil"
+            },
+            {
+                "question": "What is the recommended amount of physical activity for adults per week?",
+                "options": [
+                    "A. 30 minutes",
+                    "B. 150 minutes",
+                    "C. 300 minutes",
+                    "D. 60 minutes"
+                ],
+                "answer": "B. 150 minutes"
+            },
+            {
+                "question": "Which food group is a good source of protein?",
+                "options": [
+                    "A. Fruits",
+                    "B. Vegetables",
+                    "C. Grains",
+                    "D. Meat"
+                ],
+                "answer": "D. Meat"
+            }
+        ]
+    },
+    "quiz9726": {
+        "topic": "india",
+        "level": "beginner",
+        "questions": [
+            {
+                "question": "What is the capital city of India?",
+                "options": [
+                    "A. Mumbai",
+                    "B. New Delhi",
+                    "C. Bangalore",
+                    "D. Kolkata"
+                ],
+                "answer": "B. New Delhi"
+            },
+            {
+                "question": "Which is the national animal of India?",
+                "options": [
+                    "A. Lion",
+                    "B. Tiger",
+                    "C. Elephant",
+                    "D. Peacock"
+                ],
+                "answer": "B. Tiger"
+            },
+            {
+                "question": "What is the official currency of India?",
+                "options": [
+                    "A. Dollar",
+                    "B. Euro",
+                    "C. Rupee",
+                    "D. Pound"
+                ],
+                "answer": "C. Rupee"
+            }
+        ]
+    }
+}

@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Teacher Dashboard</h2>
+<a href="{{ url_for('create_quiz_route') }}" class="btn btn-primary mb-3">+ Create Quiz</a>
+
+<table class="table table-bordered table-striped align-middle">
+  <thead>
+    <tr class="table-dark">
+      <th>ID</th>
+      <th>Topic</th>
+      <th>Level</th>
+      <th>Questions</th>
+      <th>Submissions</th>
+      <th>Leaderboard Visible</th>
+      <th>Allow Retakes</th>
+      <th>Allow Review</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for q in quizzes %}
+    <tr>
+      <td>{{ q.id }}</td>
+      <td>{{ q.topic }}</td>
+      <td>{{ q.level }}</td>
+      
+      <!-- Link to View Questions (Teacher Review) -->
+      <td>
+        <a href="{{ url_for('teacher_view_questions', quiz_id=q.id) }}" 
+           class="btn btn-sm btn-dark">
+           View Questions
+        </a>
+      </td>
+      
+      <!-- Link to Submissions (Needs teacher_submissions.html) -->
+      <td>
+        <a href="{{ url_for('teacher_quiz_submissions', quiz_id=q.id) }}" 
+           class="btn btn-sm btn-secondary">
+           View Submissions
+        </a>
+      </td>
+
+      <!-- Leaderboard Toggle -->
+      <td class="text-center">
+        <input type="checkbox"
+               class="form-check-input quiz-toggle"
+               data-quiz-id="{{ q.id }}"
+               data-setting="leaderboard_visible"
+               {% if q.leaderboard_visible == 1 %}checked{% endif %}>
+      </td>
+      
+      <!-- Retake Toggle -->
+      <td class="text-center">
+        <input type="checkbox"
+               class="form-check-input quiz-toggle"
+               data-quiz-id="{{ q.id }}"
+               data-setting="allow_retakes"
+               {% if q.allow_retakes == 1 %}checked{% endif %}>
+      </td>
+      
+      <!-- ✅ NEW: Student Review Toggle -->
+      <td class="text-center">
+        <input type="checkbox"
+               class="form-check-input quiz-toggle"
+               data-quiz-id="{{ q.id }}"
+               data-setting="allow_review"
+               {% if q.allow_review == 1 %}checked{% endif %}>
+      </td>
+
+      <td>
+        <a href="{{ url_for('leaderboard', quiz_id=q.id) }}" class="btn btn-sm btn-info">Leaderboard</a>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<!-- ✅ JavaScript for AJAX toggle (Unified Logic with URL fix) -->
+<script>
+// Generate a base endpoint URL in Jinja to be safe from parsing errors
+const TOGGLE_URL_BASE = "{{ url_for('toggle_quiz_setting', quiz_id='PLACEHOLDER') }}";
+
+document.querySelectorAll(".quiz-toggle").forEach((checkbox) => {
+  checkbox.addEventListener("change", async (event) => {
+    const quizId = event.target.dataset.quizId;
+    const setting = event.target.dataset.setting;
+    const value = event.target.checked ? 1 : 0;
+
+    // 1. Construct the final URL by replacing the placeholder with the dynamic quizId
+    const finalUrl = TOGGLE_URL_BASE.replace('PLACEHOLDER', encodeURIComponent(quizId));
+    
+    // Add a temporary status indicator next to the checkbox
+    const statusIndicator = document.createElement('span');
+    statusIndicator.className = 'badge bg-warning ms-2';
+    statusIndicator.textContent = 'Saving...';
+    event.target.parentNode.appendChild(statusIndicator);
+
+    try {
+      // 2. Execute fetch request
+      const response = await fetch(finalUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ setting: setting, value: value }),
+      });
+
+      if (!response.ok) {
+        throw new Error("Update failed on server.");
+      }
+      
+      statusIndicator.className = 'badge bg-success ms-2';
+      statusIndicator.textContent = 'Saved!';
+
+    } catch (e) {
+      console.error("Toggle error:", e);
+      alert(`⚠️ Failed to update ${setting}! Check console for details.`);
+      event.target.checked = !event.target.checked; // Revert checkbox state
+      statusIndicator.className = 'badge bg-danger ms-2';
+      statusIndicator.textContent = 'Failed!';
+    } finally {
+        setTimeout(() => statusIndicator.remove(), 2000); // Remove indicator after 2s
+    }
+  });
+});
+</script>
+{% endblock %}

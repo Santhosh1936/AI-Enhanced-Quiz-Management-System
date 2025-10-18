@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center mt-5">
+    <h2 class="display-4 mb-4">Quiz Completed 🎉</h2>
+    
+    <!-- Use attempt status to show if it's a provisional or final score -->
+    {% if attempt.status == 'graded' %}
+        <p class="lead">Your final score is:</p>
+        <p class="display-3 text-success">
+            <strong>{{ score|round(1) }}/{{ total }}</strong>
+        </p>
+    {% else %}
+        <p class="lead">Your provisional score (MCQs only) is:</p>
+        <p class="display-3 text-warning">
+            <strong>{{ score|round(1) }}/{{ total }}</strong>
+        </p>
+        <p class="text-muted">
+            Your quiz contains subjective questions and is **Pending Manual Review** by the teacher. Check back later for your final grade!
+        </p>
+    {% endif %}
+
+    <div class="mt-5">
+        <a href="{{ url_for('leaderboard', quiz_id=quiz_id) }}" class="btn btn-info btn-lg me-3">
+            View Leaderboard
+        </a>
+        <a href="{{ url_for('student_dashboard') }}" class="btn btn-secondary btn-lg">
+            Back to Dashboard
+        </a>
+    </div>
+</div>
+{% endblock %}

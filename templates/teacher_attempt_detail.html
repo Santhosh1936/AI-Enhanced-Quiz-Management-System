@@ -1,0 +1,168 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="mb-0">Grading Attempt #{{ attempt.id }}</h2>
+            <p class="lead text-muted">Student: <strong>{{ attempt.student }}</strong> | Quiz: {{ attempt.topic }}</p>
+            <p>Status: 
+                {% if attempt.status == 'graded' %}
+                    <span class="badge bg-success">Graded</span> by {{ attempt.graded_by }} at {{ attempt.graded_at }}
+                {% else %}
+                    <span class="badge bg-warning text-dark">Submitted - Needs Grading</span>
+                {% endif %}
+            </p>
+        </div>
+        <div class="text-end">
+            <h3 class="display-6 mb-0">Current Score: <span id="current-score-display">{{ attempt.total_score|round(1) }}</span></h3>
+            <p class="text-muted">Max Possible: {{ quiz_questions|length }}</p>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <!-- Grading Interface -->
+    {% for ans in answers %}
+        {% set q = quiz_questions[ans.question_index] %}
+        {% set qidx = ans.question_index + 1 %}
+        
+        <div class="card mb-4 shadow-sm" id="answer-card-{{ ans.id }}">
+            <div class="card-header bg-light d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Q{{ qidx }}: {{ q.question }}</h5>
+                <span class="badge {% if ans.awarded_score is not none %}bg-primary{% else %}bg-secondary{% endif %}">
+                    Score: <span id="awarded-score-{{ ans.id }}">{{ ans.awarded_score|default('N/A')|round(1) }}</span>
+                </span>
+            </div>
+
+            <div class="card-body">
+                {% if q.options %}
+                    <!-- MCQ Question Details -->
+                    <p class="fw-bold">Type: Multiple Choice (Auto-graded)</p>
+                    <p class="text-success">Correct Answer: <strong>{{ q.answer }}</strong></p>
+                    <p class="text-muted">Student Selected: 
+                        <span class="{% if ans.awarded_score == 1.0 %}text-success{% else %}text-danger{% endif %} fw-bold">
+                            {{ ans.selected_option|default('— No answer —') }}
+                        </span>
+                    </p>
+                {% else %}
+                    <!-- Subjective Question Details -->
+                    <p class="fw-bold">Type: Subjective</p>
+                    <p class="text-muted">Student Answer:</p>
+                    <div class="p-3 border rounded mb-3 bg-light">
+                        {{ ans.text_answer|default('— No answer provided —') }}
+                    </div>
+
+                    <!-- Manual Grading Form (AJAX) -->
+                    <div class="row align-items-end" data-answer-id="{{ ans.id }}">
+                        <div class="col-md-3 mb-3">
+                            <label for="score-{{ ans.id }}" class="form-label">Award Score (Max 1.0)</label>
+                            <input type="number" 
+                                   id="score-{{ ans.id }}" 
+                                   class="form-control form-control-sm"
+                                   step="0.1" min="0" max="1"
+                                   value="{{ ans.awarded_score|default(0)|round(1) }}">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="feedback-{{ ans.id }}" class="form-label">Teacher Feedback</label>
+                            <input type="text" 
+                                   id="feedback-{{ ans.id }}" 
+                                   class="form-control form-control-sm"
+                                   value="{{ ans.teacher_feedback|default('') }}">
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <button class="btn btn-sm btn-outline-success w-100 grade-btn" data-answer-id="{{ ans.id }}">
+                                Save Grade
+                            </button>
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    {% endfor %}
+    
+    <div class="card p-4 my-5 bg-light shadow-lg">
+        <h3 class="mb-3">Finalize Grading</h3>
+        <p class="lead">
+            Once you finalize, the score will be locked, the attempt status will change to "Graded", and the student's result will be updated on the leaderboard and their dashboard.
+        </p>
+        <form method="POST" action="{{ url_for('teacher_finalize_attempt', attempt_id=attempt.id) }}">
+            <button type="submit" class="btn btn-lg btn-danger" 
+                    {% if attempt.status == 'graded' %}disabled{% endif %}>
+                {% if attempt.status == 'graded' %}
+                    Already Finalized
+                {% else %}
+                    Finalize and Submit Total Grade
+                {% endif %}
+            </button>
+        </form>
+    </div>
+
+</div>
+
+<!-- AJAX Script for Single Answer Grading -->
+<script>
+    document.querySelectorAll(".grade-btn").forEach(button => {
+        button.addEventListener("click", async (event) => {
+            const answerId = event.target.dataset.answerId;
+            const scoreInput = document.getElementById(`score-${answerId}`);
+            const feedbackInput = document.getElementById(`feedback-${answerId}`);
+            
+            const awardedScore = parseFloat(scoreInput.value);
+            const teacherFeedback = feedbackInput.value;
+            
+            if (isNaN(awardedScore) || awardedScore < 0 || awardedScore > 1) {
+                alert("Score must be between 0 and 1.");
+                return;
+            }
+
+            // Simple form data construction for POST
+            const formData = new URLSearchParams();
+            formData.append('awarded_score', awardedScore);
+            formData.append('teacher_feedback', teacherFeedback);
+
+            const response = await fetch(`/teacher/answer/${answerId}/grade`, {
+                method: 'POST',
+                body: formData
+            });
+
+            if (response.ok) {
+                const result = await response.json();
+                
+                // Update the display for the single score badge
+                document.getElementById(`awarded-score-${answerId}`).textContent = result.awarded.toFixed(1);
+                
+                // Temporarily update the badge style
+                const cardHeader = document.getElementById(`answer-card-${answerId}`).querySelector('.card-header');
+                const badge = cardHeader.querySelector('.badge');
+                badge.classList.remove('bg-secondary', 'bg-warning');
+                badge.classList.add('bg-primary');
+
+                // Recalculate and update the overall score display (Client-side estimate)
+                await updateOverallScore();
+                
+                alert("Grade saved successfully! Finalize the attempt to make it official.");
+            } else {
+                const error = await response.json();
+                alert(`Error saving grade: ${error.error}`);
+            }
+        });
+    });
+    
+    // Function to sum all awarded scores on the page and update the header display
+    async function updateOverallScore() {
+        let totalScore = 0;
+        document.querySelectorAll("[id^='score-']").forEach(input => {
+            const score = parseFloat(input.value);
+            if (!isNaN(score) && score >= 0) {
+                totalScore += score;
+            }
+        });
+        document.getElementById("current-score-display").textContent = totalScore.toFixed(1);
+    }
+    
+    // Run on load for subjective questions that already have scores
+    updateOverallScore();
+
+</script>
+{% endblock %}

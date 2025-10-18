@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Create a New Quiz</h2>
+
+<form method="POST" class="form">
+  <div class="mb-3">
+    <label for="topic">Topic:</label>
+    <input type="text" id="topic" name="topic" class="form-control" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="level">Difficulty Level:</label>
+    <select id="level" name="level" class="form-control" required>
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label for="num_questions">Number of Questions:</label>
+    <input type="number" id="num_questions" name="num_questions" class="form-control" value="5" min="1" max="20" required>
+  </div>
+
+  <!-- Checkbox for Leaderboard Visibility -->
+  <div class="form-check mb-3">
+    <input type="checkbox" class="form-check-input" id="leaderboard_visible" name="leaderboard_visible" value="1">
+    <label class="form-check-label" for="leaderboard_visible">
+      Allow students to view the leaderboard after attempting
+    </label>
+  </div>
+
+  <!-- Checkbox for Retake Control -->
+  <div class="form-check mb-3">
+    <input type="checkbox" class="form-check-input" id="allow_retakes" name="allow_retakes" value="1">
+    <label class="form-check-label" for="allow_retakes">
+      Allow students to retake this quiz
+    </label>
+  </div>
+  
+  <!-- ✅ NEW: Checkbox for Student Review Control -->
+  <div class="form-check mb-3">
+    <input type="checkbox" class="form-check-input" id="allow_review" name="allow_review" value="1">
+    <label class="form-check-label" for="allow_review">
+      Allow students to review their answers after grading
+    </label>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Generate Quiz</button>
+</form>
+{% endblock %}
